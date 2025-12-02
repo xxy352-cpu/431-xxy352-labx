@@ -1,0 +1,21 @@
+---
+title: Projects
+---
+
+## A New Path for Immunotherapy in TNBC 
+
+Bispecific T-cell engagers (BiTEs) are an emerging class of immunotherapies designed to redirect and activate T cells against cancer with high precision. While BiTEs have demonstrated strong clinical success in hematologic malignancies, no approved BiTE therapy exists for triple-negative breast cancer (TNBC), a heterogeneous and aggressive disease with limited treatment options. Developing new antigen-specific BiTEs that can effectively recruit T cells against TNBC represents a critical unmet need and a major opportunity to expand immunotherapy into solid tumors.
+
+----
+
+## A Targeted BiTE Platform Built for Solid Tumors
+
+Our work explores a novel BiTE strategy that leverages a tumor-associated membrane receptor highly enriched in TNBC. Building on prior findings from our group showing the therapeutic relevance of this target, we designed modular BiTE constructs that couple T-cell engagement with selective recognition of TNBC cells. Early in-vitro evaluations show that these agents can activate immune effector cells and suppress tumor cell growth under controlled co-culture conditions, supporting the feasibility of this targeting approach.
+
+---
+
+## Building the Next Generation of Immune Engagers 
+
+The next phase of this project focuses on defining the immune activation profile, pharmacologic behavior, and antitumor potential of these BiTE candidates across relevant experimental systems. By integrating functional assays, immune signaling readouts, and in-vivo modeling, we aim to build a rigorous translational framework for assessing how this BiTE platform performs within the complex TNBC microenvironment. These studies will help identify the most promising constructs for future therapeutic development.
+
+

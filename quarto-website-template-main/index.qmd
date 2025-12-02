@@ -1,0 +1,38 @@
+---
+about:
+  template: jolla
+  id: about-block
+  image: img/myimage.jpeg          # <-- put your photo file here
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/cher-yuan-3b6454173
+    - icon: envelope
+      text: Email
+      href: "xxy352@case.edu"
+---
+
+::: {#about-block}
+:::
+
+# Welcome
+
+Hi, I’m Cher Yuan, a PhD student in Pathology at CWRU, where my toolkit includes T cells, cytokines, and a stubborn optimism that we can outsmart cancer.
+
+I engineer bispecific T-cell engagers (BiTEs), dissect the TNBC tumor microenvironment, and work toward advancing the next generation of immunotherapy.
+
+This site was created for PQHS 431 Lab X.
+
+On this site, you’ll find:
+
+- A quick overview of who I am and what I’m working on now  
+- Highlights of my education, research, and projects 
+- A link to download my CV
+- Ways to connect with me
+
+I’m always happy to connect about **research, collaborations, or opportunities**.
+
+- **Email:** xxy352@case.edu  
+- **LinkedIn:** https://www.linkedin.com/in/cher-yuan-3b6454173
+
+

@@ -1,0 +1,12 @@
+---
+title: "Photography"
+---
+
+Beyond the lab, you’ll usually find me underwater, on a plane, or with my pet in tow.
+
+::: {layout-ncol=2}
+
+![](whiskey.jpeg)
+
+:::
+
